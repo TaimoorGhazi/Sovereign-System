@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ren:*)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-git --turbopack)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npm install lucide-react uuid zustand)",
+      "Bash(npm install -D @types/uuid)",
+      "Bash(npm run build)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
